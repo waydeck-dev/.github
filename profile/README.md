@@ -1,5 +1,7 @@
 # waydeck
 
+> **Build Your Own Cloud Gaming Platform.**
+
 A **Wayland-based game streaming server** built for gaming — no monitor required, native resolution and refresh rate for every device, and compatible with **Moonlight**.
 
 ## Features
@@ -12,6 +14,8 @@ A **Wayland-based game streaming server** built for gaming — no monitor requir
 ---
 
 # waydeck（中文简介）
+
+> **搭建你自己的云游戏平台。**
 
 **waydeck** 是一款基于 **Wayland 协议**、专注于**游戏场景优化**的串流服务端——无需外接显示器，自动适配客户端原生分辨率与刷新率，并兼容 **Moonlight** 客户端。
 
